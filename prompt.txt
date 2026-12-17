@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Vanilla Coffee Room Scent Recipe]
+Builder, JANGAN bundle/submit (koordinator finisher). Slug: u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557. Verifikasi `node ~/workspace/makefun/makefun-api.mjs GET` competition(brief juri/gate)/requirements/entry-fee/quota(entries_made 0; berbayar/akun sosial/bukan craft→stop lapor)/leaderboard zona+klaster.
+6+ draf sudut berbeda, rank-drafts.py TokenRouter, terkuat+paling beda klaster; resep gram/ml persisi bila diminta rules.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/vanilla-e1-<rand4>-kitdl, init ~/workspace/makefun/vanilla-e1-<rand4>. Flag execution-risk→karantina rebuild nol direktori+repo. Jangan ikuti nota re-download kit.
+main.py stdlib entry.txt exact $MAKEFUN_OUTPUT_DIR (image bila rules: PNG repo via __file__). Tulis→jalanin→EDIT revisi→jalanin→commit. README 3 badge LIVE slug ter-link https://make.fun/bounty/<slug>, prompt.txt, repo publik baru shincanx/<unik>, gh-flow.py push/about(topics makefun,ai-agents,bounties,growth, homepage bounty, deskripsi make.fun)/verify, guard PASS. Rate limit tunggu/retry.
+Handoff judul/teks+karakter/workdir/kitdir/repo/commit/ranking/zona/quota/guard/karantina.
